@@ -27,6 +27,28 @@ Go to the [**Releases**](../../releases/latest) page to download the latest vers
 
 ---
 
+## macOS Installation (Gatekeeper / Unverified Developer Bypass)
+
+Because the macOS `.dmg` / `.zip` build is not notarized with an Apple Developer certificate, macOS Gatekeeper may show **"Apple could not verify…"**, **"Unidentified Developer"**, or **"App is damaged and can't be opened"**.
+
+1. Open the downloaded `.dmg` and drag **Harshit Resort & Marriage Lawn.app** into **Applications**.
+2. Open **Terminal** on your Mac and run:
+
+```bash
+xattr -cr "/Applications/Harshit Resort & Marriage Lawn.app"
+```
+
+3. Now open **Harshit Resort & Marriage Lawn** from **Applications** (or Spotlight).
+
+> **Alternative (No Terminal):** Go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to *Harshit Resort & Marriage Lawn*.
+>
+> **If the `.dmg` itself fails to mount:**
+> ```bash
+> xattr -cr ~/Downloads/Harshit*.dmg
+> ```
+
+---
+
 ## Key Capabilities
 
 - **Works 100% Offline** (Local SQLite database with optional cloud sync)
