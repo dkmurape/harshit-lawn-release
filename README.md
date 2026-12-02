@@ -15,13 +15,13 @@ Go to the [**Releases**](../../releases/latest) page to download the latest vers
 | Platform | Architecture | Installer File |
 | :--- | :--- | :--- |
 | **Windows** (10 / 11) | 64-bit (`x64`) | `Harshit Resort & Marriage Lawn Setup x.x.x.exe` |
-| **macOS** (Intel) | `x64` | `Harshit Resort & Marriage Lawn-x.x.x.dmg` / `.zip` |
+| **macOS** (Universal — Intel + Apple Silicon, macOS 11+) | `universal` (`x64` + `arm64`) | `Harshit-Lawn-x.x.x-universal.dmg` / `.zip` |
 
 ---
 
 ## Installation & Updates
 
-1. Download the `.exe` (Windows) or `.dmg` (Intel macOS) from [**Latest Release**](../../releases/latest).
+1. Download the `.exe` (Windows) or `-universal.dmg` (macOS 11+, Intel & Apple Silicon) from [**Latest Release**](../../releases/latest).
 2. Run the installer and launch **Harshit Resort & Marriage Lawn** from your Desktop or Start Menu.
 3. **Automatic Updates:** Once installed, the software automatically checks this repository for new updates and installs them silently.
 
